@@ -63,7 +63,10 @@ GitHub Packages에 배포한 뒤 `pkixops-crypto-sample`의 `pom.xml`에 일반 
 </dependency>
 ```
 
-## 라이선스 유의사항
-SEED 알고리즘 본체(S-box·키 스케줄)는 KISA가 OpenSSL 프로젝트에 기고한 코드를 가져왔다. 원 코드의 BSD 스타일
-저작권 고지("Copyright (c) 2007 KISA... Redistribution and use... provided that the following conditions are
-met...")를 `seed.h`/`seed.c`에 그대로 남겨뒀다 — 이 파일들을 다시 배포할 때도 그 고지를 지워서는 안 된다.
+## 라이선스
+프로젝트 전체는 [Apache License 2.0](LICENSE)(Copyright 2026 TaeHeun Lee)로 배포한다.
+
+다만 SEED 알고리즘 본체(S-box·키 스케줄)는 KISA가 OpenSSL 프로젝트에 기고한 코드를 가져온 것이라, 원 코드의
+BSD 스타일 저작권 고지("Copyright (c) 2007 KISA... Redistribution and use... provided that the following
+conditions are met...")를 `seed.h`/`seed.c`에 그대로 남겨뒀다 — 이 파일들을 다시 배포할 때도 그 고지를 지워서는
+안 된다.

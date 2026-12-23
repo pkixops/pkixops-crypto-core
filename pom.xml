@@ -14,6 +14,19 @@
     unix/linux/mac/windows 네이티브 바이너리를 jar 안에 전부 번들하고, 런타임에 맞는 것만 꺼내 쓴다.
   </description>
 
+  <licenses>
+    <license>
+      <name>Apache License, Version 2.0</name>
+      <url>https://www.apache.org/licenses/LICENSE-2.0.txt</url>
+    </license>
+  </licenses>
+  <developers>
+    <developer>
+      <name>TaeHeun Lee</name>
+      <email>nixstory@gmail.com</email>
+    </developer>
+  </developers>
+
   <properties>
     <maven.compiler.release>17</maven.compiler.release>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
